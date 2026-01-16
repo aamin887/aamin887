@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **aamin887/aamin887** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +13,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Computer Science student with a strong interest in both the logical world of software and the tangible world of microcontrollers. My academic journey is focused on core CS principles while I independently explore embedded programming and the expansive field of Artificial Intelligence. I'm excited by the potential of AI to transform systems and am on a path to understand its different specializations.
+
+Currently Working On: "Sharpening my C++ skills," "Building a smart plant-watering system with Arduino," or "Taking an online Intro to Python for AI course
+
+Technical Landscape: Javascript(React), MongoDB, Node(Express) Python, C | Arduino | Git |
+
+Learning Journey: Data Structures & Algorithms, Embedded C, and exploring AI fundamentals via Youtube and FreeCodeCamp.
+
+Seeking: Internship opportunities, hackathon teams, and mentorship in software or embedded development.
